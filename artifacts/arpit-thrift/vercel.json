@@ -1,0 +1,9 @@
+{
+  "rewrites": [
+    { "source": "/((?!api/).*)", "destination": "/index.html" }
+  ],
+  "buildCommand": "pnpm --filter @workspace/arpit-thrift run build",
+  "outputDirectory": "artifacts/arpit-thrift/dist/public",
+  "installCommand": "pnpm install",
+  "framework": null
+}
